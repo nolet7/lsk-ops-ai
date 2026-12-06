@@ -6,8 +6,16 @@ PROJECT_ID="${PROJECT_ID:?set PROJECT_ID}"
 REGION="${REGION:-us-central1}"
 ENV_NAME="${ENV_NAME:-dev}"
 
-url() { gcloud run services describe "lsk-$1-${ENV_NAME}" --region "$REGION" \
-          --project "$PROJECT_ID" --format 'value(status.url)'; }
+url() {
+  local u
+  u="$(gcloud run services describe "lsk-$1-${ENV_NAME}" --region "$REGION" \
+        --project "$PROJECT_ID" --format 'value(status.url)' 2>/dev/null || true)"
+  if [ -z "$u" ]; then
+    echo "Service lsk-$1-${ENV_NAME} is not deployed. Run ./deploy/gcp/deploy.sh first." >&2
+    exit 1
+  fi
+  echo "$u"
+}
 KEY="$(gcloud secrets versions access latest --secret "lsk-api-key-${ENV_NAME}" --project "$PROJECT_ID")"
 H=(-sS --fail -H "X-API-Key: ${KEY}" -H "Content-Type: application/json")
 
