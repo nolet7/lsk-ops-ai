@@ -15,6 +15,20 @@ SA="${SA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com"
 LLM_PROVIDER="${LLM_PROVIDER:-none}"     # set to vertex to use Gemini on Vertex AI
 STEP="${1:-all}"
 
+if [ "$PROJECT_ID" = "your-project" ] || [ "$PROJECT_ID" = "your-project-id" ]; then
+  echo "PROJECT_ID is still the placeholder. Run 'gcloud projects list' and export a real ID." >&2
+  exit 1
+fi
+if ! gcloud projects describe "$PROJECT_ID" --format 'value(projectId)' >/dev/null 2>&1; then
+  echo "Project '$PROJECT_ID' not found or no access for $(gcloud config get-value account 2>/dev/null)." >&2
+  echo "Check 'gcloud projects list', or create one: gcloud projects create $PROJECT_ID" >&2
+  exit 1
+fi
+if [ "$(gcloud billing projects describe "$PROJECT_ID" --format 'value(billingEnabled)' 2>/dev/null)" != "True" ]; then
+  echo "Billing is not enabled on '$PROJECT_ID' (Cloud Run and Cloud Build need it)." >&2
+  echo "Link it: gcloud billing accounts list; gcloud billing projects link $PROJECT_ID --billing-account=XXXXXX-XXXXXX-XXXXXX" >&2
+  exit 1
+fi
 gcloud config set project "$PROJECT_ID" >/dev/null
 
 setup() {
