@@ -1,6 +1,7 @@
 #!/bin/sh
 # Starts the service named by $APP on $PORT (Cloud Run sets PORT).
 set -e
+echo "lsk-ops-ai: starting APP=${APP} on PORT=${PORT:-8080}"
 case "$APP" in
   validator|forecast|assistant|governance)
     exec uvicorn "lsk_ops.${APP}.app:app" --host 0.0.0.0 --port "${PORT:-8080}" --workers 1

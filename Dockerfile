@@ -23,11 +23,13 @@ COPY scripts ./scripts
 COPY docker/entrypoint.sh /entrypoint.sh
 
 # Train models at build time so every container starts with versioned artifacts.
+# sed strips Windows CRLF line endings in case the repo was checked out on Windows.
 RUN python -m lsk_ops.forecast.train > /dev/null \
+    && sed -i 's/\r$//' /entrypoint.sh \
     && chmod +x /entrypoint.sh \
     && useradd --create-home --uid 10001 lsk \
     && chown -R lsk /app
 USER lsk
 
 EXPOSE 8080
-ENTRYPOINT ["/entrypoint.sh"]
+ENTRYPOINT ["/bin/sh", "/entrypoint.sh"]

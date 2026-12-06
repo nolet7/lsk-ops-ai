@@ -1,0 +1,6 @@
+# Keep shell scripts and the Dockerfile LF on every OS (Windows checkouts included)
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
