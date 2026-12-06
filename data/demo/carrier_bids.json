@@ -1,0 +1,74 @@
+[
+  {
+    "bid_id": "BID-001",
+    "carrier": "Carrier-A",
+    "origin": "Mill-North",
+    "destination": "Port-East",
+    "distance_km": 180,
+    "mode": "truck",
+    "weight_t": 24.0,
+    "quoted_usd_per_t": 25.0,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  },
+  {
+    "bid_id": "BID-002",
+    "carrier": "Carrier-B",
+    "origin": "Mill-North",
+    "destination": "Port-East",
+    "distance_km": 180,
+    "mode": "truck",
+    "weight_t": 24.0,
+    "quoted_usd_per_t": 33.5,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  },
+  {
+    "bid_id": "BID-003",
+    "carrier": "Carrier-C",
+    "origin": "Refinery-A",
+    "destination": "DC-South",
+    "distance_km": 540,
+    "mode": "truck",
+    "weight_t": 24.0,
+    "quoted_usd_per_t": 71.0,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  },
+  {
+    "bid_id": "BID-004",
+    "carrier": "Carrier-D",
+    "origin": "Refinery-A",
+    "destination": "DC-South",
+    "distance_km": 540,
+    "mode": "truck",
+    "weight_t": 24.0,
+    "quoted_usd_per_t": 62.0,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  },
+  {
+    "bid_id": "BID-005",
+    "carrier": "Carrier-E",
+    "origin": "Refinery-B",
+    "destination": "Customer-Bakery",
+    "distance_km": 95,
+    "mode": "truck",
+    "weight_t": 24.0,
+    "quoted_usd_per_t": 19.9,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  },
+  {
+    "bid_id": "BID-006",
+    "carrier": "Carrier-F",
+    "origin": "Port-East",
+    "destination": "Refinery-A",
+    "distance_km": 260,
+    "mode": "rail",
+    "weight_t": 90.0,
+    "quoted_usd_per_t": 21.0,
+    "valid_until": "2027-03-31",
+    "notes": "Demo bid document (stored in MongoDB in production)."
+  }
+]

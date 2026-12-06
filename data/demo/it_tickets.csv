@@ -1,0 +1,89 @@
+ticket_id,text,category
+INC00014,"I got an email that my agent will be retired, what do I need to do? urgent",copilot_governance
+INC00052,MFA prompt keeps failing on my phone since this morning,password
+INC00018,Can I still create new agents in the Default environment? urgent,copilot_governance
+INC00021,How many Copilot credits does my department have?,copilot_governance
+INC00013,"I got an email that my agent will be retired, what do I need to do?",copilot_governance
+INC00042,Locked out of my account after password change urgent,password
+INC00012,Who approves promoting my Copilot agent from Dev to Prod? since this morning,copilot_governance
+INC00075,VPN disconnects every few minutes please help,network
+INC00037,"Cannot open the SAP report, says no authorization",access
+INC00041,Locked out of my account after password change,password
+INC00016,"I got an email that my agent will be retired, what do I need to do? since this morning",copilot_governance
+INC00034,Request maker access in the Supply Chain Dev environment urgent,access
+INC00019,Can I still create new agents in the Default environment? please help,copilot_governance
+INC00055,Forgot my password and cannot log in please help,password
+INC00078,Wi-Fi is down in the packaging warehouse urgent,network
+INC00062,Printer at the weighbridge is jammed again urgent,hardware
+INC00003,How do I move my Copilot agent out of the Default environment? please help,copilot_governance
+INC00051,MFA prompt keeps failing on my phone please help,password
+INC00065,Docking station not detecting monitor,hardware
+INC00031,Please add me to the supply chain Teams channel please help,access
+INC00023,How many Copilot credits does my department have? please help,copilot_governance
+INC00028,I need access to the finance shared drive since this morning,access
+INC00046,Need a password reset for my laptop urgent,password
+INC00086,Cannot reach the intranet from the plant network urgent,network
+INC00027,I need access to the finance shared drive please help,access
+INC00066,Docking station not detecting monitor urgent,hardware
+INC00088,Cannot reach the intranet from the plant network since this morning,network
+INC00053,Forgot my password and cannot log in,password
+INC00022,How many Copilot credits does my department have? urgent,copilot_governance
+INC00063,Printer at the weighbridge is jammed again please help,hardware
+INC00033,Request maker access in the Supply Chain Dev environment,access
+INC00076,VPN disconnects every few minutes since this morning,network
+INC00038,"Cannot open the SAP report, says no authorization urgent",access
+INC00060,Laptop screen flickering at the scale house since this morning,hardware
+INC00044,Locked out of my account after password change since this morning,password
+INC00059,Laptop screen flickering at the scale house please help,hardware
+INC00011,Who approves promoting my Copilot agent from Dev to Prod? please help,copilot_governance
+INC00050,MFA prompt keeps failing on my phone urgent,password
+INC00079,Wi-Fi is down in the packaging warehouse please help,network
+INC00029,Please add me to the supply chain Teams channel,access
+INC00030,Please add me to the supply chain Teams channel urgent,access
+INC00032,Please add me to the supply chain Teams channel since this morning,access
+INC00017,Can I still create new agents in the Default environment?,copilot_governance
+INC00082,Teams calls are choppy from the mill office urgent,network
+INC00002,How do I move my Copilot agent out of the Default environment? urgent,copilot_governance
+INC00085,Cannot reach the intranet from the plant network,network
+INC00077,Wi-Fi is down in the packaging warehouse,network
+INC00004,How do I move my Copilot agent out of the Default environment? since this morning,copilot_governance
+INC00036,Request maker access in the Supply Chain Dev environment since this morning,access
+INC00080,Wi-Fi is down in the packaging warehouse since this morning,network
+INC00067,Docking station not detecting monitor please help,hardware
+INC00047,Need a password reset for my laptop please help,password
+INC00005,"My Power Automate flow is in Default, which departmental Dev environment should I use?",copilot_governance
+INC00039,"Cannot open the SAP report, says no authorization please help",access
+INC00081,Teams calls are choppy from the mill office,network
+INC00010,Who approves promoting my Copilot agent from Dev to Prod? urgent,copilot_governance
+INC00035,Request maker access in the Supply Chain Dev environment please help,access
+INC00071,Barcode scanner not reading truck tags please help,hardware
+INC00074,VPN disconnects every few minutes urgent,network
+INC00054,Forgot my password and cannot log in urgent,password
+INC00070,Barcode scanner not reading truck tags urgent,hardware
+INC00025,I need access to the finance shared drive,access
+INC00057,Laptop screen flickering at the scale house,hardware
+INC00006,"My Power Automate flow is in Default, which departmental Dev environment should I use? urgent",copilot_governance
+INC00064,Printer at the weighbridge is jammed again since this morning,hardware
+INC00072,Barcode scanner not reading truck tags since this morning,hardware
+INC00061,Printer at the weighbridge is jammed again,hardware
+INC00020,Can I still create new agents in the Default environment? since this morning,copilot_governance
+INC00007,"My Power Automate flow is in Default, which departmental Dev environment should I use? please help",copilot_governance
+INC00056,Forgot my password and cannot log in since this morning,password
+INC00001,How do I move my Copilot agent out of the Default environment?,copilot_governance
+INC00045,Need a password reset for my laptop,password
+INC00008,"My Power Automate flow is in Default, which departmental Dev environment should I use? since this morning",copilot_governance
+INC00049,MFA prompt keeps failing on my phone,password
+INC00087,Cannot reach the intranet from the plant network please help,network
+INC00040,"Cannot open the SAP report, says no authorization since this morning",access
+INC00009,Who approves promoting my Copilot agent from Dev to Prod?,copilot_governance
+INC00043,Locked out of my account after password change please help,password
+INC00073,VPN disconnects every few minutes,network
+INC00083,Teams calls are choppy from the mill office please help,network
+INC00015,"I got an email that my agent will be retired, what do I need to do? please help",copilot_governance
+INC00058,Laptop screen flickering at the scale house urgent,hardware
+INC00024,How many Copilot credits does my department have? since this morning,copilot_governance
+INC00084,Teams calls are choppy from the mill office since this morning,network
+INC00068,Docking station not detecting monitor since this morning,hardware
+INC00026,I need access to the finance shared drive urgent,access
+INC00069,Barcode scanner not reading truck tags,hardware
+INC00048,Need a password reset for my laptop since this morning,password

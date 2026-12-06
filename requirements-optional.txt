@@ -1,0 +1,22 @@
+# Optional extras - install the ones you want to switch on.
+# UI
+streamlit>=1.46
+gradio>=4.36
+# Experiment tracking (Module 5)
+mlflow>=2.14
+# Deep learning / NLP (Module 6): HuggingFace zero-shot triage backend
+transformers>=4.42
+torch>=2.3
+# LLM on Google Cloud (Module 7): Vertex AI Gemini via the Google Gen AI SDK
+google-genai>=1.0
+# Vector databases (Module 8)
+faiss-cpu>=1.8
+chromadb>=0.5
+pinecone>=5.0
+# Frameworks (Module 9)
+langchain>=0.2
+llama-index>=0.10
+# Postgres driver for Cloud SQL (Module 4)
+psycopg[binary]>=3.1
+# Cache (Module 11)
+redis>=5.0

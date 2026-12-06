@@ -1,0 +1,13 @@
+.git
+.github
+**/__pycache__
+.pytest_cache
+.ruff_cache
+models/*.joblib
+models/*.json
+data/*.db
+mlruns
+.env
+tests
+docs
+deploy

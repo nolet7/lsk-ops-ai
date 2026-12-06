@@ -1,0 +1,121 @@
+invoice_id,po_number,vendor,qty,unit_price,currency,invoice_text
+INV-90001,PO-7001,Bag Mill,414,49.22,EUR,Invoice INV-90001 from Bag Mill. Reference PO-7001. Quantity 414 at EUR 49.22 each.
+INV-90002,PO-7002,Lime Supply,167,64.1,EUR,Invoice INV-90002 from Lime Supply. Reference PO-7002. Quantity 167 at EUR 64.1 each.
+INV-90003,PO-7003,Lime Supply,293,107.67,EUR,Invoice INV-90003 from Lime Supply. Reference PO-7003. Quantity 293 at EUR 107.67 each.
+INV-90004,PO-7004,Spare Parts Ltd,219,113.65,EUR,Invoice INV-90004 from Spare Parts Ltd. Reference PO-7004. Quantity 219 at EUR 113.65 each.
+INV-90005,PO-7005,Spare Parts Ltd,268,112.75,EUR,Invoice INV-90005 from Spare Parts Ltd. Reference PO-7005. Quantity 268 at EUR 112.75 each.
+INV-90006,PO-7006,Bag Mill,62,104.28,EUR,Invoice INV-90006 from Bag Mill. Reference PO-7006. Quantity 62 at EUR 104.28 each.
+INV-90007,PO-7007,Bag Mill,248,87.97,EUR,Invoice INV-90007 from Bag Mill. Reference PO-7007. Quantity 248 at EUR 87.97 each.
+INV-90008,PO-7008,Lime Supply,293,56.23,EUR,Invoice INV-90008 from Lime Supply. Reference PO-7008. Quantity 293 at EUR 56.23 each.
+INV-90009,PO-7009,Packaging Co,433,108.36,EUR,Invoice INV-90009 from Packaging Co. Reference PO-7009. Quantity 433 at EUR 108.36 each.
+INV-90010,PO-7010,Packaging Co,113,84.23,EUR,Invoice INV-90010 from Packaging Co. Reference PO-7010. Quantity 113 at EUR 84.23 each.
+INV-90011,PO-7011,Spare Parts Ltd,141,17.74,EUR,Invoice INV-90011 from Spare Parts Ltd. Reference PO-7011. Quantity 141 at EUR 17.74 each.
+INV-90012,PO-7012,Fuel Depot,406,10.89,EUR,Invoice INV-90012 from Fuel Depot. Reference PO-7012. Quantity 406 at EUR 10.89 each.
+INV-90013,PO-7013,Fuel Depot,49,7.86,EUR,Invoice INV-90013 from Fuel Depot. Reference PO-7013. Quantity 49 at EUR 7.86 each.
+INV-90014,PO-7014,Packaging Co,488,85.21,EUR,Invoice INV-90014 from Packaging Co. Reference PO-7014. Quantity 488 at EUR 85.21 each.
+INV-90015,PO-7015,Packaging Co,198,39.33,EUR,Invoice INV-90015 from Packaging Co. Reference PO-7015. Quantity 198 at EUR 39.33 each.
+INV-90016,PO-7016,Spare Parts Ltd,326,62.9,EUR,Invoice INV-90016 from Spare Parts Ltd. Reference PO-7016. Quantity 326 at EUR 62.9 each.
+INV-90017,PO-7017,Lime Supply,76,41.78,EUR,Invoice INV-90017 from Lime Supply. Reference PO-7017. Quantity 76 at EUR 41.78 each.
+INV-90018,PO-7018,Fuel Depot,169,87.9,EUR,Invoice INV-90018 from Fuel Depot. Reference PO-7018. Quantity 169 at EUR 87.9 each.
+INV-90019,PO-7019,Packaging Co,480,100.15,EUR,Invoice INV-90019 from Packaging Co. Reference PO-7019. Quantity 480 at EUR 100.15 each.
+INV-90020,PO-7020,Spare Parts Ltd,93,112.4,EUR,Invoice INV-90020 from Spare Parts Ltd. Reference PO-7020. Quantity 93 at EUR 112.4 each.
+INV-90021,PO-7021,Packaging Co,242,48.09,EUR,Invoice INV-90021 from Packaging Co. Reference PO-7021. Quantity 242 at EUR 48.09 each.
+INV-90022,PO-7022,Packaging Co,301,70.93,EUR,Invoice INV-90022 from Packaging Co. Reference PO-7022. Quantity 301 at EUR 70.93 each.
+INV-90023,PO-7023,Lime Supply,220,8.7,EUR,Invoice INV-90023 from Lime Supply. Reference PO-7023. Quantity 220 at EUR 8.7 each.
+INV-90024,PO-9975,Spare Parts Ltd,306,51.66,EUR,Invoice INV-90024 from Spare Parts Ltd. Reference PO-7024. Quantity 306 at EUR 51.66 each.
+INV-90025,PO-7025,Spare Parts Ltd,207,52.03,EUR,Invoice INV-90025 from Spare Parts Ltd. Reference PO-7025. Quantity 207 at EUR 52.03 each.
+INV-90026,PO-7026,Spare Parts Ltd,128,71.56,EUR,Invoice INV-90026 from Spare Parts Ltd. Reference PO-7026. Quantity 128 at EUR 71.56 each.
+INV-90027,PO-7027,Bag Mill,408,78.65,EUR,Invoice INV-90027 from Bag Mill. Reference PO-7027. Quantity 408 at EUR 78.65 each.
+INV-90028,PO-7028,Spare Parts Ltd,39,95.46,EUR,Invoice INV-90028 from Spare Parts Ltd. Reference PO-7028. Quantity 39 at EUR 95.46 each.
+INV-90029,PO-7029,Packaging Co,276,53.77,EUR,Invoice INV-90029 from Packaging Co. Reference PO-7029. Quantity 276 at EUR 53.77 each.
+INV-90030,PO-7030,Lime Supply,176,36.65,EUR,Invoice INV-90030 from Lime Supply. Reference PO-7030. Quantity 176 at EUR 36.65 each.
+INV-90031,PO-9968,Packaging Co,146,86.47,EUR,Invoice INV-90031 from Packaging Co. Reference PO-7031. Quantity 146 at EUR 86.47 each.
+INV-90032,PO-7032,Bag Mill,449,10.99,EUR,Invoice INV-90032 from Bag Mill. Reference PO-7032. Quantity 449 at EUR 10.99 each.
+INV-90033,PO-7033,Bag Mill,140,78.18,EUR,Invoice INV-90033 from Bag Mill. Reference PO-7033. Quantity 140 at EUR 78.18 each.
+INV-90034,PO-7034,Bag Mill,262,79.62,EUR,Invoice INV-90034 from Bag Mill. Reference PO-7034. Quantity 262 at EUR 79.62 each.
+INV-90035,PO-7035,Lime Supply,402,87.3,EUR,Invoice INV-90035 from Lime Supply. Reference PO-7035. Quantity 402 at EUR 87.3 each.
+INV-90036,PO-7036,Spare Parts Ltd,169,6.19,EUR,Invoice INV-90036 from Spare Parts Ltd. Reference PO-7036. Quantity 169 at EUR 6.19 each.
+INV-90037,PO-7037,Packaging Co,145,104.88,EUR,Invoice INV-90037 from Packaging Co. Reference PO-7037. Quantity 145 at EUR 104.88 each.
+INV-90038,PO-7038,Fuel Depot,395,107.87,EUR,Invoice INV-90038 from Fuel Depot. Reference PO-7038. Quantity 395 at EUR 107.87 each.
+INV-90039,PO-7039,Lime Supply,391,37.57,EUR,Invoice INV-90039 from Lime Supply. Reference PO-7039. Quantity 391 at EUR 37.57 each.
+INV-90040,PO-7040,Spare Parts Ltd,123,97.56,EUR,Invoice INV-90040 from Spare Parts Ltd. Reference PO-7040. Quantity 123 at EUR 97.56 each.
+INV-90041,PO-7041,Lime Supply,147,97.35,EUR,Invoice INV-90041 from Lime Supply. Reference PO-7041. Quantity 147 at EUR 97.35 each.
+INV-90042,PO-7042,Packaging Co,453,16.52,EUR,Invoice INV-90042 from Packaging Co. Reference PO-7042. Quantity 453 at EUR 16.52 each.
+INV-90043,PO-7043,Spare Parts Ltd,238,31.96,EUR,Invoice INV-90043 from Spare Parts Ltd. Reference PO-7043. Quantity 238 at EUR 31.96 each.
+INV-90044,PO-7044,Bag Mill,174,10.89,EUR,Invoice INV-90044 from Bag Mill. Reference PO-7044. Quantity 174 at EUR 10.89 each.
+INV-90045,PO-7045,Fuel Depot,112,56.49,EUR,Invoice INV-90045 from Fuel Depot. Reference PO-7045. Quantity 112 at EUR 56.49 each.
+INV-90046,PO-7046,Packaging Co,143,8.08,EUR,Invoice INV-90046 from Packaging Co. Reference PO-7046. Quantity 143 at EUR 8.08 each.
+INV-90047,PO-7047,Bag Mill,275,94.13,EUR,Invoice INV-90047 from Bag Mill. Reference PO-7047. Quantity 275 at EUR 94.13 each.
+INV-90048,PO-9951,Spare Parts Ltd,438,43.13,EUR,Invoice INV-90048 from Spare Parts Ltd. Reference PO-7048. Quantity 438 at EUR 43.13 each.
+INV-90049,PO-7049,Bag Mill,75,114.18,EUR,Invoice INV-90049 from Bag Mill. Reference PO-7049. Quantity 75 at EUR 114.18 each.
+INV-90050,PO-7050,Bag Mill,91,43.39,EUR,Invoice INV-90050 from Bag Mill. Reference PO-7050. Quantity 91 at EUR 43.39 each.
+INV-90051,PO-7051,Spare Parts Ltd,103,107.83,EUR,Invoice INV-90051 from Spare Parts Ltd. Reference PO-7051. Quantity 103 at EUR 107.83 each.
+INV-90052,PO-7052,Fuel Depot,428,12.27,EUR,Invoice INV-90052 from Fuel Depot. Reference PO-7052. Quantity 428 at EUR 12.27 each.
+INV-90053,PO-7053,Spare Parts Ltd,75,83.62,EUR,Invoice INV-90053 from Spare Parts Ltd. Reference PO-7053. Quantity 75 at EUR 83.62 each.
+INV-90054,PO-7054,Spare Parts Ltd,195,33.16,EUR,Invoice INV-90054 from Spare Parts Ltd. Reference PO-7054. Quantity 195 at EUR 33.16 each.
+INV-90055,PO-7055,Lime Supply,21,8.55,EUR,Invoice INV-90055 from Lime Supply. Reference PO-7055. Quantity 21 at EUR 8.55 each.
+INV-90056,PO-7056,Lime Supply,375,98.34,EUR,Invoice INV-90056 from Lime Supply. Reference PO-7056. Quantity 375 at EUR 98.34 each.
+INV-90057,PO-7057,Bag Mill,384,110.18,EUR,Invoice INV-90057 from Bag Mill. Reference PO-7057. Quantity 384 at EUR 110.18 each.
+INV-90058,PO-7058,Fuel Depot,53,64.06,EUR,Invoice INV-90058 from Fuel Depot. Reference PO-7058. Quantity 53 at EUR 64.06 each.
+INV-90059,PO-7059,Spare Parts Ltd,251,40.47,EUR,Invoice INV-90059 from Spare Parts Ltd. Reference PO-7059. Quantity 251 at EUR 40.47 each.
+INV-90060,PO-7060,Packaging Co,45,78.58,EUR,Invoice INV-90060 from Packaging Co. Reference PO-7060. Quantity 45 at EUR 78.58 each.
+INV-90061,PO-7061,Packaging Co,291,115.17,EUR,Invoice INV-90061 from Packaging Co. Reference PO-7061. Quantity 291 at EUR 115.17 each.
+INV-90062,PO-7062,Packaging Co,343,48.47,EUR,Invoice INV-90062 from Packaging Co. Reference PO-7062. Quantity 343 at EUR 48.47 each.
+INV-90063,PO-7063,Bag Mill,24,9.67,EUR,Invoice INV-90063 from Bag Mill. Reference PO-7063. Quantity 24 at EUR 9.67 each.
+INV-90064,PO-7064,Fuel Depot,186,12.55,EUR,Invoice INV-90064 from Fuel Depot. Reference PO-7064. Quantity 186 at EUR 12.55 each.
+INV-90065,PO-7065,Lime Supply,298,115.4,EUR,Invoice INV-90065 from Lime Supply. Reference PO-7065. Quantity 298 at EUR 115.4 each.
+INV-90066,PO-7066,Spare Parts Ltd,435,8.49,EUR,Invoice INV-90066 from Spare Parts Ltd. Reference PO-7066. Quantity 435 at EUR 8.49 each.
+INV-90067,PO-7067,Lime Supply,140,39.19,EUR,Invoice INV-90067 from Lime Supply. Reference PO-7067. Quantity 140 at EUR 39.19 each.
+INV-90068,PO-7068,Lime Supply,48,103.79,EUR,Invoice INV-90068 from Lime Supply. Reference PO-7068. Quantity 48 at EUR 103.79 each.
+INV-90069,PO-7069,Packaging Co,137,67.14,EUR,Invoice INV-90069 from Packaging Co. Reference PO-7069. Quantity 137 at EUR 67.14 each.
+INV-90070,PO-7070,Bag Mill,399,11.11,EUR,Invoice INV-90070 from Bag Mill. Reference PO-7070. Quantity 399 at EUR 11.11 each.
+INV-90071,PO-7071,Packaging Co,72,63.01,EUR,Invoice INV-90071 from Packaging Co. Reference PO-7071. Quantity 72 at EUR 63.01 each.
+INV-90072,PO-7072,Spare Parts Ltd,359,66.28,EUR,Invoice INV-90072 from Spare Parts Ltd. Reference PO-7072. Quantity 359 at EUR 66.28 each.
+INV-90073,PO-7073,Fuel Depot,259,99.38,EUR,Invoice INV-90073 from Fuel Depot. Reference PO-7073. Quantity 259 at EUR 99.38 each.
+INV-90074,PO-7074,Packaging Co,185,115.64,EUR,Invoice INV-90074 from Packaging Co. Reference PO-7074. Quantity 185 at EUR 115.64 each.
+INV-90075,PO-7075,Packaging Co,402,38.92,EUR,Invoice INV-90075 from Packaging Co. Reference PO-7075. Quantity 402 at EUR 38.92 each.
+INV-90076,PO-7076,Lime Supply,164,94.83,EUR,Invoice INV-90076 from Lime Supply. Reference PO-7076. Quantity 164 at EUR 94.83 each.
+INV-90077,PO-7077,Packaging Co,287,64.01,EUR,Invoice INV-90077 from Packaging Co. Reference PO-7077. Quantity 287 at EUR 64.01 each.
+INV-90078,PO-7078,Fuel Depot,136,111.8,EUR,Invoice INV-90078 from Fuel Depot. Reference PO-7078. Quantity 136 at EUR 111.8 each.
+INV-90079,PO-7079,Fuel Depot,162,66.66,EUR,Invoice INV-90079 from Fuel Depot. Reference PO-7079. Quantity 162 at EUR 66.66 each.
+INV-90080,PO-7080,Lime Supply,493,27.36,EUR,Invoice INV-90080 from Lime Supply. Reference PO-7080. Quantity 493 at EUR 27.36 each.
+INV-90081,PO-7081,Bag Mill,475,85.15,EUR,Invoice INV-90081 from Bag Mill. Reference PO-7081. Quantity 475 at EUR 85.15 each.
+INV-90082,PO-7082,Bag Mill,244,40.98,EUR,Invoice INV-90082 from Bag Mill. Reference PO-7082. Quantity 244 at EUR 40.98 each.
+INV-90083,PO-7083,Lime Supply,457,102.68,EUR,Invoice INV-90083 from Lime Supply. Reference PO-7083. Quantity 457 at EUR 102.68 each.
+INV-90084,PO-7084,Packaging Co,455,74.84,EUR,Invoice INV-90084 from Packaging Co. Reference PO-7084. Quantity 455 at EUR 74.84 each.
+INV-90085,PO-7085,Lime Supply,382,115.95,EUR,Invoice INV-90085 from Lime Supply. Reference PO-7085. Quantity 382 at EUR 115.95 each.
+INV-90086,PO-7086,Spare Parts Ltd,40,115.45,EUR,Invoice INV-90086 from Spare Parts Ltd. Reference PO-7086. Quantity 40 at EUR 115.45 each.
+INV-90087,PO-7087,Packaging Co,81,58.24,EUR,Invoice INV-90087 from Packaging Co. Reference PO-7087. Quantity 81 at EUR 58.24 each.
+INV-90088,PO-9911,Lime Supply,305,14.86,EUR,Invoice INV-90088 from Lime Supply. Reference PO-7088. Quantity 305 at EUR 14.86 each.
+INV-90089,PO-7089,Spare Parts Ltd,96,36.58,EUR,Invoice INV-90089 from Spare Parts Ltd. Reference PO-7089. Quantity 96 at EUR 36.58 each.
+INV-90090,PO-7090,Lime Supply,106,44.98,EUR,Invoice INV-90090 from Lime Supply. Reference PO-7090. Quantity 106 at EUR 44.98 each.
+INV-90091,PO-7091,Fuel Depot,121,49.78,EUR,Invoice INV-90091 from Fuel Depot. Reference PO-7091. Quantity 121 at EUR 49.78 each.
+INV-90092,PO-7092,Spare Parts Ltd,253,65.86,EUR,Invoice INV-90092 from Spare Parts Ltd. Reference PO-7092. Quantity 253 at EUR 65.86 each.
+INV-90093,PO-7093,Bag Mill,18,5.8,EUR,Invoice INV-90093 from Bag Mill. Reference PO-7093. Quantity 18 at EUR 5.8 each.
+INV-90094,PO-7094,Fuel Depot,79,85.82,EUR,Invoice INV-90094 from Fuel Depot. Reference PO-7094. Quantity 79 at EUR 85.82 each.
+INV-90095,PO-9904,Bag Mill,349,70.18,EUR,Invoice INV-90095 from Bag Mill. Reference PO-7095. Quantity 349 at EUR 70.18 each.
+INV-90096,PO-7096,Fuel Depot,255,106.93,EUR,Invoice INV-90096 from Fuel Depot. Reference PO-7096. Quantity 255 at EUR 106.93 each.
+INV-90097,PO-7097,Bag Mill,48,46.49,EUR,Invoice INV-90097 from Bag Mill. Reference PO-7097. Quantity 48 at EUR 46.49 each.
+INV-90098,PO-7098,Fuel Depot,465,86.44,EUR,Invoice INV-90098 from Fuel Depot. Reference PO-7098. Quantity 465 at EUR 86.44 each.
+INV-90099,PO-7099,Packaging Co,51,8.99,EUR,Invoice INV-90099 from Packaging Co. Reference PO-7099. Quantity 51 at EUR 8.99 each.
+INV-90100,PO-7100,Fuel Depot,317,109.52,EUR,Invoice INV-90100 from Fuel Depot. Reference PO-7100. Quantity 317 at EUR 109.52 each.
+INV-90101,PO-7101,Bag Mill,462,103.12,EUR,Invoice INV-90101 from Bag Mill. Reference PO-7101. Quantity 462 at EUR 103.12 each.
+INV-90102,PO-7102,Lime Supply,88,23.5,EUR,Invoice INV-90102 from Lime Supply. Reference PO-7102. Quantity 88 at EUR 23.5 each.
+INV-90103,PO-7103,Bag Mill,198,117.18,EUR,Invoice INV-90103 from Bag Mill. Reference PO-7103. Quantity 198 at EUR 117.18 each.
+INV-90104,PO-7104,Spare Parts Ltd,292,90.32,EUR,Invoice INV-90104 from Spare Parts Ltd. Reference PO-7104. Quantity 292 at EUR 90.32 each.
+INV-90105,PO-7105,Lime Supply,23,72.42,EUR,Invoice INV-90105 from Lime Supply. Reference PO-7105. Quantity 23 at EUR 72.42 each.
+INV-90106,PO-7106,Spare Parts Ltd,72,118.15,EUR,Invoice INV-90106 from Spare Parts Ltd. Reference PO-7106. Quantity 72 at EUR 118.15 each.
+INV-90107,PO-7107,Packaging Co,346,49.35,EUR,Invoice INV-90107 from Packaging Co. Reference PO-7107. Quantity 346 at EUR 49.35 each.
+INV-90108,PO-7108,Spare Parts Ltd,476,89.1,EUR,Invoice INV-90108 from Spare Parts Ltd. Reference PO-7108. Quantity 476 at EUR 89.1 each.
+INV-90109,PO-7109,Fuel Depot,82,97.97,EUR,Invoice INV-90109 from Fuel Depot. Reference PO-7109. Quantity 82 at EUR 97.97 each.
+INV-90110,PO-7110,Packaging Co,41,104.61,EUR,Invoice INV-90110 from Packaging Co. Reference PO-7110. Quantity 41 at EUR 104.61 each.
+INV-90111,PO-7111,Packaging Co,414,19.82,EUR,Invoice INV-90111 from Packaging Co. Reference PO-7111. Quantity 414 at EUR 19.82 each.
+INV-90112,PO-7112,Bag Mill,319,59.66,EUR,Invoice INV-90112 from Bag Mill. Reference PO-7112. Quantity 319 at EUR 59.66 each.
+INV-90113,PO-7113,Spare Parts Ltd,114,117.65,EUR,Invoice INV-90113 from Spare Parts Ltd. Reference PO-7113. Quantity 114 at EUR 117.65 each.
+INV-90114,PO-7114,Fuel Depot,496,25.74,EUR,Invoice INV-90114 from Fuel Depot. Reference PO-7114. Quantity 496 at EUR 25.74 each.
+INV-90115,PO-7115,Packaging Co,418,19.1,EUR,Invoice INV-90115 from Packaging Co. Reference PO-7115. Quantity 418 at EUR 19.1 each.
+INV-90116,PO-7116,Bag Mill,51,109.06,EUR,Invoice INV-90116 from Bag Mill. Reference PO-7116. Quantity 51 at EUR 109.06 each.
+INV-90117,PO-7117,Packaging Co,425,92.44,EUR,Invoice INV-90117 from Packaging Co. Reference PO-7117. Quantity 425 at EUR 92.44 each.
+INV-90118,PO-7118,Packaging Co,303,6.66,EUR,Invoice INV-90118 from Packaging Co. Reference PO-7118. Quantity 303 at EUR 6.66 each.
+INV-90119,PO-7119,Lime Supply,440,117.89,EUR,Invoice INV-90119 from Lime Supply. Reference PO-7119. Quantity 440 at EUR 117.89 each.
+INV-90120,PO-7120,Packaging Co,190,36.53,EUR,Invoice INV-90120 from Packaging Co. Reference PO-7120. Quantity 190 at EUR 36.53 each.

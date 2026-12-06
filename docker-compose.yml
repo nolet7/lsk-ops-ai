@@ -1,0 +1,35 @@
+# Local run of the whole platform: docker compose up --build  ->  UI at http://localhost:8501
+x-common: &common
+  build: .
+  image: lsk-ops-ai:local
+  environment: &env
+    LSK_API_KEY: dev-api-key
+    LSK_JWT_SECRET: dev-jwt-secret-change-me-32-bytes-min
+    LSK_ENV: local
+    VALIDATOR_URL: http://validator:8080
+    FORECAST_URL: http://forecast:8080
+    ASSISTANT_URL: http://assistant:8080
+    GOVERNANCE_URL: http://governance:8080
+
+services:
+  validator:
+    <<: *common
+    environment: { <<: *env, APP: validator }
+    ports: ["8001:8080"]
+  forecast:
+    <<: *common
+    environment: { <<: *env, APP: forecast }
+    ports: ["8002:8080"]
+  assistant:
+    <<: *common
+    environment: { <<: *env, APP: assistant }
+    ports: ["8003:8080"]
+  governance:
+    <<: *common
+    environment: { <<: *env, APP: governance }
+    ports: ["8004:8080"]
+  ui:
+    <<: *common
+    environment: { <<: *env, APP: ui }
+    ports: ["8501:8080"]
+    depends_on: [validator, forecast, assistant, governance]
