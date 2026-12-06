@@ -54,7 +54,7 @@ setup() {
   for name in lsk-api-key lsk-jwt-secret; do
     secret="${name}-${ENV_NAME}"
     if ! gcloud secrets describe "$secret" >/dev/null 2>&1; then
-      openssl rand -hex 32 | tr -d '\n' | gcloud secrets create "$secret" --data-file=- \
+      openssl rand -hex 32 | tr -d '\r\n' | gcloud secrets create "$secret" --data-file=- \
         --replication-policy=automatic
     fi
     gcloud secrets add-iam-policy-binding "$secret" --member "serviceAccount:${SA}" \
@@ -68,7 +68,7 @@ build() {
 }
 
 url_of() {
-  gcloud run services describe "$1" --region "$REGION" --format 'value(status.url)'
+  gcloud run services describe "$1" --region "$REGION" --format 'value(status.url)' | tr -d '\r'
 }
 
 deploy_one() {

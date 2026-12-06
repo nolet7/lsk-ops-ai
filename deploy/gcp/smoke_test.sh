@@ -9,14 +9,14 @@ ENV_NAME="${ENV_NAME:-dev}"
 url() {
   local u
   u="$(gcloud run services describe "lsk-$1-${ENV_NAME}" --region "$REGION" \
-        --project "$PROJECT_ID" --format 'value(status.url)' 2>/dev/null || true)"
+        --project "$PROJECT_ID" --format 'value(status.url)' 2>/dev/null | tr -d '\r' || true)"
   if [ -z "$u" ]; then
     echo "Service lsk-$1-${ENV_NAME} is not deployed. Run ./deploy/gcp/deploy.sh first." >&2
     exit 1
   fi
   echo "$u"
 }
-KEY="$(gcloud secrets versions access latest --secret "lsk-api-key-${ENV_NAME}" --project "$PROJECT_ID")"
+KEY="$(gcloud secrets versions access latest --secret "lsk-api-key-${ENV_NAME}" --project "$PROJECT_ID" | tr -d '\r\n')"
 H=(-sS --fail -H "X-API-Key: ${KEY}" -H "Content-Type: application/json")
 
 echo "--- health";      for s in validator forecast assistant governance; do curl -sS --fail "$(url "$s")/health"; echo; done

@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def _env(name: str, default: str) -> str:
-    return os.getenv(name, default)
+    # strip() guards against secrets saved with a trailing \r or \n (e.g. created on Windows)
+    return os.getenv(name, default).strip()
 
 
 @dataclass(frozen=True)

@@ -8,12 +8,12 @@ import httpx
 import pandas as pd
 import streamlit as st
 
-API_KEY = os.getenv("LSK_API_KEY", "dev-api-key")
+API_KEY = os.getenv("LSK_API_KEY", "dev-api-key").strip()
 URLS = {
-    "validator": os.getenv("VALIDATOR_URL", "http://localhost:8001"),
-    "forecast": os.getenv("FORECAST_URL", "http://localhost:8002"),
-    "assistant": os.getenv("ASSISTANT_URL", "http://localhost:8003"),
-    "governance": os.getenv("GOVERNANCE_URL", "http://localhost:8004"),
+    "validator": os.getenv("VALIDATOR_URL", "http://localhost:8001").strip(),
+    "forecast": os.getenv("FORECAST_URL", "http://localhost:8002").strip(),
+    "assistant": os.getenv("ASSISTANT_URL", "http://localhost:8003").strip(),
+    "governance": os.getenv("GOVERNANCE_URL", "http://localhost:8004").strip(),
 }
 
 st.set_page_config(page_title="LSK Ops AI", layout="wide")

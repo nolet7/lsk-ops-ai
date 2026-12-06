@@ -6,7 +6,7 @@ import time
 import uuid
 
 from fastapi import FastAPI, Request
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 
 from lsk_ops import __version__
 from lsk_ops.config import get_settings
@@ -42,6 +42,10 @@ def create_app(title: str, description: str, lifespan=None) -> FastAPI:
     @app.exception_handler(DomainError)
     async def domain_error(_: Request, exc: DomainError):
         return JSONResponse(status_code=422, content={"detail": str(exc)})
+
+    @app.get("/", include_in_schema=False)
+    def root() -> RedirectResponse:
+        return RedirectResponse("/docs")
 
     @app.get("/health", tags=["ops"])
     def health() -> dict:
